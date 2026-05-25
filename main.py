@@ -43,3 +43,5 @@ while True:
         print("Invalid option. Enter 1, 2 or 3.")
 
 print("To jest testowy print")
+
+print("To jest branch nowa-rzecz")
